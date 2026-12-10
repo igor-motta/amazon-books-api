@@ -1,0 +1,6 @@
+{
+  "name": "Folio — Revisão e Consulta Amazon Livros",
+  "description": "Auditoria técnica, pacote reutilizável para servidores Node.js e aplicação web editorial para consultas de livros na Amazon Brasil com fallback inteligente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
